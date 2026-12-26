@@ -1,0 +1,12 @@
+---
+layout: base.njk
+---
+{{ content | safe }}
+{% for category in documents %}
+<h2>{{ category.title }}</h2>
+<ul>
+{%- for file in category.files %}
+  <li><a href="{{ file.url }}" target="_blank">{{ file.name }}</a></li>
+{%- endfor %}
+</ul>
+{% endfor %}

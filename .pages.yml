@@ -1,0 +1,79 @@
+# Pages CMS (https://app.pagescms.org) reads this to build the editor.
+settings:
+  content:
+    merge: true
+media:
+  - name: yhdistys
+    label: "Dokumentit: Yhdistystoiminta"
+    input: src/doccarit/Yhdistystoiminta
+    output: /doccarit/Yhdistystoiminta
+    rename: false
+    extensions: [pdf, doc, docx, xlsx, jpg, jpeg, png]
+  - name: lehtijutut
+    label: "Dokumentit: Lehtijutut ja historia"
+    input: src/doccarit/Lehtijutut-historia
+    output: /doccarit/Lehtijutut-historia
+    rename: false
+    extensions: [pdf, doc, docx, xlsx, jpg, jpeg, png]
+  - name: tiedotteet
+    label: "Dokumentit: Tiedotteet ja raportit"
+    input: src/doccarit/Tiedotteet-raportit
+    output: /doccarit/Tiedotteet-raportit
+    rename: false
+    extensions: [pdf, doc, docx, xlsx, jpg, jpeg, png]
+  - name: kuvat
+    label: Kuvat
+    input: src/wp-content/uploads
+    output: /wp-content/uploads
+    categories: [image]
+content:
+  - name: etusivu
+    label: Etusivu
+    type: file
+    path: src/pages/etusivu.md
+    fields:
+      - { name: title, label: Otsikko, type: string, required: true }
+      - { name: body, label: Sisältö, type: rich-text, options: { media: kuvat } }
+      - { name: permalink, type: string, hidden: true }
+      - { name: order, type: number, hidden: true }
+      - { name: layout, type: string, hidden: true }
+  - name: uutiset
+    label: Uutiset
+    type: file
+    path: src/pages/uutiset.md
+    fields:
+      - { name: title, label: Otsikko, type: string, required: true }
+      - { name: body, label: Sisältö, type: rich-text, options: { media: kuvat } }
+      - { name: permalink, type: string, hidden: true }
+      - { name: order, type: number, hidden: true }
+      - { name: layout, type: string, hidden: true }
+  - name: hallitus
+    label: Hallitus
+    type: file
+    path: src/pages/hallitus.md
+    fields:
+      - { name: title, label: Otsikko, type: string, required: true }
+      - { name: body, label: Sisältö, type: rich-text, options: { media: kuvat } }
+      - { name: permalink, type: string, hidden: true }
+      - { name: order, type: number, hidden: true }
+      - { name: layout, type: string, hidden: true }
+  - name: historia
+    label: Historia
+    type: file
+    path: src/pages/historia.md
+    fields:
+      - { name: title, label: Otsikko, type: string, required: true }
+      - { name: body, label: Sisältö, type: rich-text, options: { media: kuvat } }
+      - { name: permalink, type: string, hidden: true }
+      - { name: order, type: number, hidden: true }
+      - { name: layout, type: string, hidden: true }
+  - name: yhteystiedot
+    label: Yhteystiedot
+    type: file
+    path: src/pages/yhteystiedot.md
+    fields:
+      - { name: title, label: Otsikko, type: string, required: true }
+      - { name: body, label: Sisältö, type: rich-text, options: { media: kuvat } }
+      - { name: permalink, type: string, hidden: true }
+      - { name: order, type: number, hidden: true }
+      - { name: layout, type: string, hidden: true }
