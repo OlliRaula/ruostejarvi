@@ -10,6 +10,7 @@
   <header>
     <a class="site" href="/">Ruostejärven suojeluyhdistys ry</a>
     <nav>
+      <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Etusivu</a>
       {%- for item in collections.menu %}{% if item.data.order > 0 %}
       <a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.data.title }}</a>
       {%- endif %}{% endfor %}
