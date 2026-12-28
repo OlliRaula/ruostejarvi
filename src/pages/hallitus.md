@@ -1,11 +1,10 @@
 ---
-title: "Hallitus"
+title: Hallitus
 permalink: /hallitus/
 order: 1
 layout: page.njk
 ---
-
-2025 hallitus.
+2026 hallitus.
 
 VARSINAISET JÄSENET, osa-alueet
 
@@ -27,4 +26,4 @@ Sari-Anne Haavisto, Toralahden niittovastaava
 
 Tuomas Perälä Vene ja niittolaite, niitot
 
- Yhdistyksen toiminnantarjastajaksi 2025 vuosikokouksessa valittiin Riikka Holopainen ja varalle Kaisa Berg..
+ Yhdistyksen toiminnantarjastajaksi 2026 vuosikokouksessa valittiin Riikka Holopainen ja varalle Kaisa Berg..
