@@ -1,9 +1,14 @@
 ---
-title: "Uutiset"
+title: Uutiset
 permalink: /uutiset/
 order: 4
 layout: page.njk
 ---
+**Eerikkilän kaava**
+
+Yhdistyksen lausunto asema kaavaan lähetetty kuntaan.
+
+Sauli 28.12
 
 #### **2026 vuosikokous Eerikkilässä lauantaina kello 2**
 
@@ -13,7 +18,7 @@ Vierailevaa esitelmöitsijää ei nyt saatu. Yritän enempi selittää viime kau
 
 Sauli 19.6.
 
-Ps. Kuten olette Forssan Lehdestä lukeneet Rio Tinto on lopettanut malminetsinnät ja yritti myydä toimiaan vaan ei ollut ostajaa! Tammelan Särkijärven malmit on nyt rauhoitettu kahdeksi vuodeksi.
+1. Kuten olette Forssan Lehdestä lukeneet Rio Tinto on lopettanut malminetsinnät ja yritti myydä toimiaan vaan ei ollut ostajaa! Tammelan Särkijärven malmit on nyt rauhoitettu kahdeksi vuodeksi.
 
 **2026 Vohlassaaren ulkoilutapahtuma**
 
