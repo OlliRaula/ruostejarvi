@@ -10,4 +10,4 @@ Järven pinta-ala on n.170 ha, keskisyvyys 3-4 m ja syvimmät kohdatkin vain n.1
 
 Suuresta kävijämäärästä johtuen Ruostejärven Suojeluyhdistys ry:llä on vaativa tehtävä pyrkiessään pitämään järven tila sellaisella tasolla, että niin vierailijat kuin myös ranta-asukkaat voivat nauttia järvestä.
 
-Sivuston siirto on kesken, tarkista puuttuvat asiat: [vanhat.ruostejarvi.fi](https://vanhat.ruostejarvi.fi)
+Sivuston siirto on kesken, tarkista puuttuvat asiat: [vanhat sivut](/vanhat/index.html)

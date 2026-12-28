@@ -25,4 +25,4 @@ Yhdistys toimii alueen edustajana eri viranomaisten suuntaan esim kaava-asioissa
 
 Sauli 15.01.2015  
   
-Vanhasta galleriasta löytyy kuvia vuosien varrelta: [http://vanhat.ruostejarvi.fi/kuvat.html](http://vanhat.ruostejarvi.fi/kuvat.html)
+Vanhasta galleriasta löytyy kuvia vuosien varrelta: [vanha kuvagalleria](/vanhat/kuvat.html)

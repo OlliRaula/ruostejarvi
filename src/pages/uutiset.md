@@ -83,4 +83,4 @@ Kävimme edustamassa 13 tammelan järviensuojeluyhdistystä kunnanhallitukselle 
 Sauli 19.09.2024
 
 Vanhemmat uutiset löytyvät vanhoilta sivuilta:  
-[http://vanhat.ruostejarvi.fi/uutiset.html](http://vanhat.ruostejarvi.fi/uutiset.html)
+[vanhat uutiset](/vanhat/uutiset.html)
