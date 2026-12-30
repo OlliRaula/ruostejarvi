@@ -1,4 +1,4 @@
-# ruostejarvi.fi (trial)
+# ruostejarvi.fi
 
 Static copy of the WordPress site, built with Eleventy and edited with Pages CMS.
 
