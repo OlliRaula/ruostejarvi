@@ -6,7 +6,7 @@ layout: page.njk
 ---
 **Eerikkilän kaava**
 
-Yhdistyksen [lausunto](../doccarit/Yhdistystoiminta/2026%20Lausunto%20eerikkil%C3%A4%20kaava.pdf) asema kaavaan lähetetty kuntaan.
+Yhdistyksen [lausunto](https://ruostejarvi.fi/doccarit/Yhdistystoiminta/2026%20Lausunto%20eerikkil%C3%A4%20kaava.pdf) asema kaavaan lähetetty kuntaan.
 
 Sauli 28.12
 
