@@ -1,6 +1,6 @@
 # ruostejarvi.fi
 
-Static copy of the WordPress site, built with Eleventy and edited with Pages CMS.
+Website of Ruostejärven suojeluyhdistys ry, the association for protecting lake Ruostejärvi in Tammela. Built with Eleventy and edited with Pages CMS.
 
 - `npm start`: preview at http://localhost:8080
 - `npm run build`: write the site to `_site/`
