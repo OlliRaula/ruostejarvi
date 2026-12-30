@@ -4,6 +4,12 @@ permalink: /uutiset/
 order: 4
 layout: page.njk
 ---
+**Vohlassaari 27.2.2022**
+
+Vohlassaaressa lauantaina helmikuun 27. päivänä Tammelan järviensuojeluyhdistysten ulkoilu ja virkistyspäivä Vohlassaaressa (jäävaraus). Tapahtumassa yhdistykset esittelevät toimintaansa ja jakavat tietoa. Tiedotusta tulee lisää alkuvuoden puolella.
+
+Sauli 30.12.
+
 **Eerikkilän kaava**
 
 Yhdistyksen [lausunto](https://ruostejarvi.fi/doccarit/Yhdistystoiminta/2026%20Lausunto%20eerikkil%C3%A4%20kaava.pdf) asema kaavaan lähetetty kuntaan.
